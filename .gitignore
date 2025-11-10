@@ -1,0 +1,10 @@
+.venv/
+.env
+.cache/
+.cognee_system/
+.data_storage/
+__pycache__/
+*.log
+
+.cognee_data/
+raw_db/
